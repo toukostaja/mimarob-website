@@ -727,3 +727,33 @@ h1 em{color:var(--violet);font-style:normal}
 /* Capability labels and explanations carry the layout without decorative numbering. */
 .capability-list>div{grid-template-columns:minmax(0,.9fr) minmax(0,1.15fr)}
 @media(max-width:620px){.capability-list>div{display:block}.capability-list small{display:block;margin-top:3px}}
+
+/* A small analytics choice that stays separate from the marketing layout. */
+.footer-meta{display:flex;align-items:center;flex-wrap:wrap;gap:8px 24px}
+.footer-privacy{padding:6px 0;border:0;background:none;color:#a9c3d1;font:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.footer-privacy:hover,.footer-privacy:focus-visible{color:var(--aqua)}
+.analytics-banner[hidden]{display:none}
+.analytics-banner{position:fixed;z-index:100;right:18px;bottom:18px;left:18px;display:flex;align-items:center;justify-content:space-between;gap:26px;width:min(calc(100% - 36px),850px);margin-inline:auto;padding:22px 24px;border:1px solid rgba(182,255,245,.27);border-radius:14px;background:#111c34;box-shadow:0 18px 55px rgba(0,0,0,.48);color:var(--white)}
+.analytics-copy strong{display:block;margin-bottom:7px;font-family:var(--font-head);font-size:15px}
+.analytics-copy p{max-width:520px;margin:0;color:#c1d0dc;font-size:12px;line-height:1.55}
+.analytics-copy a{color:var(--aqua);text-decoration:underline;text-underline-offset:2px}
+.analytics-actions{display:flex;flex-shrink:0;gap:9px}
+.analytics-actions button{min-height:40px;padding:9px 15px;border:1px solid rgba(182,255,245,.3);border-radius:20px;background:transparent;color:var(--white);font:600 12px var(--font-body);cursor:pointer}
+.analytics-actions button:hover,.analytics-actions button:focus-visible{border-color:var(--aqua)}
+.analytics-actions #analytics-accept{border-color:var(--aqua);background:var(--aqua);color:#061426}
+.analytics-actions #analytics-accept:hover,.analytics-actions #analytics-accept:focus-visible{background:#6df7ff}
+@media(max-width:700px){.analytics-banner{align-items:stretch;flex-direction:column;gap:16px;padding:18px}.analytics-actions{justify-content:flex-end}.footer-meta{gap:15px}}
+@media(max-width:620px){.site-footer .footer-inner{flex-wrap:wrap}.footer-meta{justify-content:space-between;width:100%}.analytics-banner{right:12px;bottom:12px;left:12px;width:calc(100% - 24px)}.analytics-actions button{flex:1}}
+
+/* Plain reading layout for the site's privacy notice. */
+.privacy-main{max-width:860px;padding-top:96px;padding-bottom:110px}
+.privacy-main h1{margin:15px 0 22px;font-size:clamp(37px,5vw,58px)}
+.privacy-main h2{margin:0 0 13px;font-size:24px;line-height:1.3}
+.privacy-main section{padding-top:30px;margin-top:36px;border-top:1px solid var(--hair)}
+.privacy-main p{color:#c1d0dc;font-size:15px;line-height:1.75}
+.privacy-main .privacy-intro{font-size:18px}
+.privacy-main a{color:var(--aqua);text-decoration:underline;text-underline-offset:3px}
+.privacy-main strong{color:var(--white)}
+.privacy-updated{margin-top:40px;font-size:12px!important;color:#91a9bb!important}
+.privacy-brand{color:var(--aqua);font-family:var(--font-head);font-size:14px;font-weight:700;letter-spacing:.19em}
+@media(max-width:620px){.privacy-main{padding-top:60px;padding-bottom:70px}.privacy-main p{font-size:14px}.privacy-main .privacy-intro{font-size:16px}.privacy-main h2{font-size:21px}.footer-meta{gap:5px 16px}}
